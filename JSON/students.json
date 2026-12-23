@@ -1,0 +1,22 @@
+[
+  {
+    "name": "sam",
+    "id": 0.07,
+    "course": "AI"
+  },
+  {
+    "name": "Tharun",
+    "id": 29,
+    "course": "AI"
+  },
+  {
+    "name": "Harish",
+    "id": 21,
+    "course": "DA"
+  },
+  {
+    "name": "Aaron",
+    "id": 0.08,
+    "course": "CS"
+  }
+]
